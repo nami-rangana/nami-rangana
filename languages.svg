@@ -16,11 +16,11 @@
     </defs>
     
     <g clip-path="url(#bar-clip)">
-            <rect x="20" y="50" width="119.40910616201262" height="10" fill="#3572A5"/>
-        <rect x="139.40910616201262" y="50" width="106.57352650718593" height="10" fill="#f34b7d"/>
-        <rect x="245.98263266919855" y="50" width="74.50835049312914" height="10" fill="#4d41b1"/>
-        <rect x="320.49098316232767" y="50" width="21.238286858933836" height="10" fill="#555555"/>
-        <rect x="341.7292700212615" y="50" width="18.669989960408884" height="10" fill="#858585"/>
+            <rect x="20" y="50" width="121.61548021254107" height="10" fill="#3572A5"/>
+        <rect x="141.61548021254106" y="50" width="105.59617836400514" height="10" fill="#f34b7d"/>
+        <rect x="247.2116585765462" y="50" width="73.8250607457357" height="10" fill="#4d41b1"/>
+        <rect x="321.0367193222819" y="50" width="21.043518036823777" height="10" fill="#555555"/>
+        <rect x="342.0802373591057" y="50" width="18.498774081390568" height="10" fill="#858585"/>
     </g>
 
     
@@ -29,35 +29,35 @@
         <circle cx="0" cy="-4" r="4" fill="#3572A5"/>
         <text x="10" y="0">
             <tspan class="lang-name">Python </tspan>
-            <tspan class="lang-pct">33.2%</tspan>
+            <tspan class="lang-pct">33.8%</tspan>
         </text>
     </g>
     <g transform="translate(190, 85)">
         <circle cx="0" cy="-4" r="4" fill="#f34b7d"/>
         <text x="10" y="0">
             <tspan class="lang-name">C++ </tspan>
-            <tspan class="lang-pct">29.6%</tspan>
+            <tspan class="lang-pct">29.3%</tspan>
         </text>
     </g>
     <g transform="translate(20, 110)">
         <circle cx="0" cy="-4" r="4" fill="#4d41b1"/>
         <text x="10" y="0">
             <tspan class="lang-name">Fortran </tspan>
-            <tspan class="lang-pct">20.7%</tspan>
+            <tspan class="lang-pct">20.5%</tspan>
         </text>
     </g>
     <g transform="translate(190, 110)">
         <circle cx="0" cy="-4" r="4" fill="#555555"/>
         <text x="10" y="0">
             <tspan class="lang-name">C </tspan>
-            <tspan class="lang-pct">5.9%</tspan>
+            <tspan class="lang-pct">5.8%</tspan>
         </text>
     </g>
     <g transform="translate(20, 135)">
         <circle cx="0" cy="-4" r="4" fill="#858585"/>
         <text x="10" y="0">
             <tspan class="lang-name">Cuda </tspan>
-            <tspan class="lang-pct">5.2%</tspan>
+            <tspan class="lang-pct">5.1%</tspan>
         </text>
     </g>
 </svg>
